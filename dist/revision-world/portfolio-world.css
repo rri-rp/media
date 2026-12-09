@@ -1,0 +1,35 @@
+.portfolio-world-intro{
+  --world-intro-ink:var(--ink,#24241f);
+  --world-intro-orange:var(--hot,#e96330);
+  display:grid;grid-template-columns:minmax(0, .76fr) minmax(0,1.24fr);
+  margin:clamp(.8rem,2vw,1.6rem) 0 clamp(1.25rem,3vw,2.5rem);
+  border-block:1px solid var(--line,#d4c9b8);
+  color:var(--world-intro-ink)
+}
+.portfolio-world-intro__copy{display:grid;align-content:center;gap:.75rem;padding:clamp(.95rem,3vw,2.35rem) clamp(1rem,2.05vw,2rem) clamp(1rem,3vw,2.35rem) 0}
+.portfolio-world-intro__copy p{margin:0;color:var(--ash,#53534a);line-height:1.48}
+.portfolio-world-intro__copy .portfolio-world-intro__label{
+  display:flex;gap:.55rem;align-items:center;font:800 .7rem/1.3 var(--mono,monospace);
+  letter-spacing:.115em;text-transform:uppercase;color:var(--acid,#8b371e)
+}
+.portfolio-world-intro__label::before{content:"";display:block;width:1.15rem;height:3px;background:var(--world-intro-orange)}
+.portfolio-world-intro h1{
+  margin:0;font-family:var(--display,Arial,sans-serif);font-weight:850;
+  font-size:clamp(2rem,4vw,4rem);line-height:.99;letter-spacing:-.052em
+}
+.portfolio-world-intro h1 span{display:block;color:var(--acid,#8b371e);margin-top:.14em}
+.portfolio-world-intro__copy>p:last-child{max-width:35ch;font-size:clamp(.94rem,1.4vw,1.09rem)}
+.portfolio-world-intro__art{margin:0;position:relative;overflow:hidden;min-height:clamp(13rem,22vw,20rem);background:#e1d6c1}
+.portfolio-world-intro__art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 49%;display:block}
+.portfolio-world-intro__art figcaption{
+  position:absolute;bottom:.62rem;left:.62rem;padding:.27rem .45rem;background:#28231de8;color:#fff6e8;
+  font:700 .64rem/1.25 var(--mono,monospace);letter-spacing:.04em
+}
+.ow-atlas-head h2{font:900 clamp(2.05rem,4.4vw,4.5rem)/.97 var(--display,Arial,sans-serif);letter-spacing:-.055em;margin:0}
+.ow-atlas-head > div:has([data-story-jump]){justify-self:end;border-left:0;padding-left:0}
+@media(max-width:680px){
+  .portfolio-world-intro{grid-template-columns:minmax(0,1fr);margin-top:.65rem}
+  .portfolio-world-intro__copy{padding:.85rem 0 .9rem;gap:.53rem}
+  .portfolio-world-intro__art{min-height:0;aspect-ratio:1.85}
+  .ow-atlas-head > div:has([data-story-jump]){justify-self:start;margin-top:-.25rem}
+}
